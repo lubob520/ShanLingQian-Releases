@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/lubob520/ShanLingQian-Releases/releases/download/v1.0.2/ShanLingQian-v1.0.2-debug.apk",
-  "sha256": "1b10932cfa4cdf0971245ccd2c9e5f2949341d18873797b90097275ffaf293fe",
-  "sizeBytes": 18026587,
-  "changelog": "1. 修复设置页检查更新旧文案\n2. 增加国内 HTTPS 加速镜像自动回退，提升检查与下载稳定性\n3. 启用公开 Releases 发布仓，支持 App 内在线检查与覆盖升级"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/lubob520/ShanLingQian-Releases/releases/download/v1.0.3/ShanLingQian-v1.0.3-debug.apk",
+  "sha256": "528e76b50ba9d6f154826ca90b8a383df2feaaa621e43794cf1bc6251bd470e8",
+  "sizeBytes": 18131743,
+  "changelog": "1. 全平台升级应用内登录自动捕获 Token/Cookie（Trae CN、Qoder 自动拦截请求头）\n2. 新增讯飞星火 AStudio 自动签到（每日 +100 积分）\n3. 转正 MiniMax Code（内置登录捕获会话，每日 +400 积分防假成功）\n4. 全部 8 家主流平台可测"
 }
