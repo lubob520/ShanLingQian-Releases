@@ -1,8 +1,1 @@
-{
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://github.com/lubob520/ShanLingQian-Releases/releases/download/v1.0.3/ShanLingQian-v1.0.3-debug.apk",
-  "sha256": "528e76b50ba9d6f154826ca90b8a383df2feaaa621e43794cf1bc6251bd470e8",
-  "sizeBytes": 18131743,
-  "changelog": "1. 全平台升级应用内登录自动捕获 Token/Cookie（Trae CN、Qoder 自动拦截请求头）\n2. 新增讯飞星火 AStudio 自动签到（每日 +100 积分）\n3. 转正 MiniMax Code（内置登录捕获会话，每日 +400 积分防假成功）\n4. 全部 8 家主流平台可测"
-}
+{"changelog":"1. 修复 Trae CN 及多平台已捕获凭证因 HTTP 200 缺 data 无法保存到本地的问题；2. 内置网页默认启用桌面版 Chrome UA（可切手机版）+ 只读 fetch/XHR 请求头嗅探 + 动态 Cookie 采集；3. 平台模块新增「检测状态（只读测试是否已签）」与「网页手动签（还原登录态 + 手动确认防重）」；4. OTA 更新新增第 5 道签名证书 SHA-256 一致性校验，确保覆盖升级 100% 保留登录数据。","versionName":"1.0.4","sha256":"774e0e5aa00ff875608536050595a0d82dbf12a7a17b5b5524d2c2a67d25f840","versionCode":5,"sizeBytes":18180895,"apkUrl":"https://github.com/lubob520/ShanLingQian-Releases/releases/download/v1.0.4/ShanLingQian-v1.0.4.apk"}
