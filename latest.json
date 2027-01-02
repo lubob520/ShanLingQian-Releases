@@ -1,12 +1,8 @@
 {
   "versionCode": 18,
   "versionName": "1.0.17",
-  "channel": "stable",
-  "minSupportedVersionCode": 1,
-  "forceUpdate": false,
-  "publishedAt": "2027-01-02T10:50:00+08:00",
-  "downloadUrl": "https://github.com/lubob520/ShanLingQian-Releases/releases/download/v1.0.17/ShanLingQian-v1.0.17.apk",
+  "apkUrl": "https://github.com/lubob520/ShanLingQian-Releases/releases/download/v1.0.17/ShanLingQian-v1.0.17.apk",
   "sha256": "8ac27220a505eb411f660f3d73a30fe0d65e2b8d6373f1ee84891db7c4c0755c",
   "sizeBytes": 18626284,
-  "notes": "1. 修复商汤小浣熊今日签到误报 +1200 积分的问题（收敛为单日 +300）；\n2. 修复全平台多账号 WebView 会话串号：添加新账号或切换账号时自动按域名清理旧 Cookie 与 WebStorage，仅还原目标账号会话；\n3. 内置网页顶栏明确显示当前操作账号备注，后台多账号自动签到切换时同样完全隔离；\n4. 小浣熊「＋ 添加账号」直达双通道弹层。"
+  "changelog": "1. 修复商汤小浣熊今日签到误报 +1200 积分的问题（收敛为单日 +300）；\n2. 修复全平台多账号 WebView 会话串号：添加新账号或切换账号时自动按域名清理旧 Cookie 与 WebStorage，仅还原目标账号会话；\n3. 内置网页顶栏明确显示当前操作账号备注，后台多账号自动签到切换时同样完全隔离；\n4. 小浣熊「＋ 添加账号」直达双通道弹层。"
 }
